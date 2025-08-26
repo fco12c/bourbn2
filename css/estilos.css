@@ -1,0 +1,87 @@
+/* Estilos personalizados */
+body {
+  font-family: 'Playfair Display', serif;
+  scroll-behavior: smooth;
+}
+
+.parallax {
+  height: 100vh;
+  background: linear-gradient(to bottom, rgba(65, 65, 67, 0.8), rgba(27,31,59,0.5)), url('../img/head.jpg') no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+section {
+  padding-top: 80px;
+}
+
+/* Estilos iniciales: menú transparente */
+.navbar-transparent {
+    background-color: transparent;
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.navbar-scrolled {
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand span {
+    font-weight: bold;
+    color: #1B1F3B;
+}
+
+.nav-link {
+    color: #1B1F3B !important;
+    font-weight: 500;
+}
+.nav-link:hover {
+    color: #F6C6B9 !important;
+}
+
+
+.navbar-brand img {
+    max-height: 80px;
+}
+
+/*Seccion de servicios*/
+.content-section {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  padding: 100px 20px;
+  position: relative;
+}
+
+.section-title {
+  font-weight: 700;
+  color: #1B1F3B;
+}
+
+.service-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1B1F3B;
+}
+
+.service-desc {
+  font-size: 1.1rem;
+  color: #4D4D4D;
+}
+
+.service-img {
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+.service-img:hover {
+  transform: scale(1.03);
+}
+
+/*footer*/
+.footer {
+  background-color: #1B1F3B;
+}
